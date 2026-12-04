@@ -1,0 +1,14 @@
+﻿minimail-nameserver  | 2026-12-04 12:01:18,096 [INFO] [nameserver] Listening on 0.0.0.0:53 (UDP), loaded 6 record keys
+minimail-nameserver  | 2026-12-04 12:04:58,531 [INFO] [nameserver] Query #1 from 10.0.0.2:57738 | b.test MX -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:05:15,077 [INFO] [nameserver] Query #2 from 10.0.0.2:52716 | mail.b.test A -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:05:34,681 [INFO] [nameserver] Query #3 from 10.0.0.2:59242 | b.test MX -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:05:34,686 [INFO] [nameserver] Query #4 from 10.0.0.2:41205 | mail.b.test A -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:05:34,737 [INFO] [nameserver] Query #5 from 10.0.0.2:48775 | missing.test MX -> rcode=3 answers=0
+minimail-nameserver  | 2026-12-04 12:05:34,747 [INFO] [nameserver] Query #6 from 10.0.0.2:36069 | c.test MX -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:05:34,748 [INFO] [nameserver] Query #7 from 10.0.0.2:56086 | mail.c.test A -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:05:34,807 [INFO] [nameserver] Query #8 from 10.0.0.4:44844 | a.test MX -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:05:34,810 [INFO] [nameserver] Query #9 from 10.0.0.4:44601 | mail.a.test A -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:08:09,951 [INFO] [nameserver] Query #10 from 10.0.0.2:45898 | b.test MX -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:08:09,962 [INFO] [nameserver] Query #11 from 10.0.0.2:43699 | mail.b.test A -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:09:01,847 [INFO] [nameserver] Query #12 from 10.0.0.2:56404 | b.test MX -> rcode=0 answers=1
+minimail-nameserver  | 2026-12-04 12:09:01,859 [INFO] [nameserver] Query #13 from 10.0.0.2:49797 | mail.b.test A -> rcode=0 answers=1

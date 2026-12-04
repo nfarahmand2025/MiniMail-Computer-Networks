@@ -1,0 +1,33 @@
+﻿minimail-mail-b  | 2026-12-04 12:01:20,034 [INFO] [mailserver] [b.test] Seeded account 'bob'
+minimail-mail-b  | 2026-12-04 12:01:20,034 [INFO] [mailserver] MailServer 'b.test' listening on 0.0.0.0:2525 (DNS=10.0.0.10:53)
+minimail-mail-b  | 2026-12-04 12:05:34,424 [INFO] [mailserver] [b.test] Connected: 10.0.0.1:39396
+minimail-mail-b  | 2026-12-04 12:05:34,483 [INFO] [mailserver] [b.test] LOGIN ok: bob
+minimail-mail-b  | 2026-12-04 12:05:34,692 [INFO] [mailserver] [b.test] Connected: 10.0.0.2:34704
+minimail-mail-b  | 2026-12-04 12:05:34,693 [INFO] [mailserver] [b.test] HELLO from a.test
+minimail-mail-b  | 2026-12-04 12:05:34,710 [INFO] [mailserver] [b.test] RELAY msg_id=36544801-c516-47c6-9d6a-898f0900b816 (stored)
+minimail-mail-b  | 2026-12-04 12:05:34,713 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.2:34704
+minimail-mail-b  | 2026-12-04 12:05:34,725 [INFO] [mailserver] [b.test] Connected: 10.0.0.2:34718
+minimail-mail-b  | 2026-12-04 12:05:34,725 [INFO] [mailserver] [b.test] HELLO from a.test
+minimail-mail-b  | 2026-12-04 12:05:34,727 [INFO] [mailserver] [b.test] RELAY msg_id=36544801-c516-47c6-9d6a-898f0900b816 (duplicate)
+minimail-mail-b  | 2026-12-04 12:05:34,729 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.2:34718
+minimail-mail-b  | 2026-12-04 12:05:34,732 [INFO] [mailserver] [b.test] Connected: 10.0.0.2:34734
+minimail-mail-b  | 2026-12-04 12:05:34,732 [INFO] [mailserver] [b.test] HELLO from a.test
+minimail-mail-b  | 2026-12-04 12:05:34,734 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.2:34734
+minimail-mail-b  | 2026-12-04 12:05:34,743 [INFO] [mailserver] [b.test] Connected: 10.0.0.2:34740
+minimail-mail-b  | 2026-12-04 12:05:34,743 [INFO] [mailserver] [b.test] HELLO from a.test
+minimail-mail-b  | 2026-12-04 12:05:34,745 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.2:34740
+minimail-mail-b  | 2026-12-04 12:05:35,414 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.1:39396
+minimail-mail-b  | 2026-12-04 12:08:10,023 [INFO] [mailserver] [b.test] Connected: 10.0.0.2:49160
+minimail-mail-b  | 2026-12-04 12:08:10,031 [INFO] [mailserver] [b.test] HELLO from a.test
+minimail-mail-b  | 2026-12-04 12:08:10,099 [INFO] [mailserver] [b.test] RELAY msg_id=93fdcfff-0152-47e0-b8a2-f4031f0c2755 (stored)
+minimail-mail-b  | 2026-12-04 12:08:10,102 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.2:49160
+minimail-mail-b  | 2026-12-04 12:08:10,119 [INFO] [mailserver] [b.test] Connected: 10.0.0.1:57552
+minimail-mail-b  | 2026-12-04 12:08:10,158 [INFO] [mailserver] [b.test] LOGIN ok: bob
+minimail-mail-b  | 2026-12-04 12:08:10,192 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.1:57552
+minimail-mail-b  | 2026-12-04 12:09:01,979 [INFO] [mailserver] [b.test] Connected: 10.0.0.2:54386
+minimail-mail-b  | 2026-12-04 12:09:01,979 [INFO] [mailserver] [b.test] HELLO from a.test
+minimail-mail-b  | 2026-12-04 12:09:02,756 [INFO] [mailserver] [b.test] RELAY msg_id=159e5f1f-e2ef-4f2d-abb3-db03e8c75795 (stored)
+minimail-mail-b  | 2026-12-04 12:09:02,778 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.2:54386
+minimail-mail-b  | 2026-12-04 12:09:02,877 [INFO] [mailserver] [b.test] Connected: 10.0.0.1:52152
+minimail-mail-b  | 2026-12-04 12:09:02,931 [INFO] [mailserver] [b.test] LOGIN ok: bob
+minimail-mail-b  | 2026-12-04 12:09:03,042 [INFO] [mailserver] [b.test] Disconnected: 10.0.0.1:52152

@@ -1,0 +1,68 @@
+﻿minimail-mail-a  | 2026-12-04 12:01:19,738 [INFO] [mailserver] [a.test] Seeded account 'alice'
+minimail-mail-a  | 2026-12-04 12:01:19,738 [INFO] [mailserver] MailServer 'a.test' listening on 0.0.0.0:2525 (DNS=10.0.0.10:53)
+minimail-mail-a  | 2026-12-04 12:05:34,274 [INFO] [mailserver] [a.test] Connected: 10.0.0.1:47170
+minimail-mail-a  | 2026-12-04 12:05:34,346 [INFO] [mailserver] [a.test] LOGIN ok: alice
+minimail-mail-a  | 2026-12-04 12:05:34,674 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for b.test MX
+minimail-mail-a  | 2026-12-04 12:05:34,684 [INFO] [mailserver] DNS resolved b.test MX -> [{'name': 'b.test', 'type': 15, 'ttl': 30, 'preference': 10, 'exchange': 'mail.b.test'}]
+minimail-mail-a  | 2026-12-04 12:05:34,685 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for mail.b.test A
+minimail-mail-a  | 2026-12-04 12:05:34,687 [INFO] [mailserver] DNS resolved mail.b.test A -> [{'name': 'mail.b.test', 'type': 1, 'ttl': 30, 'ip': '10.0.0.3'}]
+minimail-mail-a  | 2026-12-04 12:05:34,688 [INFO] [mailserver] [a.test] Relaying msg_id=36544801-c516-47c6-9d6a-898f0900b816 to 10.0.0.3:2525 (to=bob@b.test)
+minimail-mail-a  | 2026-12-04 12:05:34,711 [INFO] [mailserver] [a.test] msg_id=36544801-c516-47c6-9d6a-898f0900b816 delivered to 10.0.0.3
+minimail-mail-a  | 2026-12-04 12:05:34,722 [INFO] [mailserver] DNS cache HIT: b.test MX
+minimail-mail-a  | 2026-12-04 12:05:34,723 [INFO] [mailserver] DNS cache HIT: mail.b.test A
+minimail-mail-a  | 2026-12-04 12:05:34,723 [INFO] [mailserver] [a.test] Relaying msg_id=36544801-c516-47c6-9d6a-898f0900b816 to 10.0.0.3:2525 (to=bob@b.test)
+minimail-mail-a  | 2026-12-04 12:05:34,728 [INFO] [mailserver] [a.test] msg_id=36544801-c516-47c6-9d6a-898f0900b816 delivered to 10.0.0.3
+minimail-mail-a  | 2026-12-04 12:05:34,731 [INFO] [mailserver] DNS cache HIT: b.test MX
+minimail-mail-a  | 2026-12-04 12:05:34,731 [INFO] [mailserver] DNS cache HIT: mail.b.test A
+minimail-mail-a  | 2026-12-04 12:05:34,731 [INFO] [mailserver] [a.test] Relaying msg_id=36544801-c516-47c6-9d6a-898f0900b816 to 10.0.0.3:2525 (to=bob@b.test)
+minimail-mail-a  | 2026-12-04 12:05:34,736 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for missing.test MX
+minimail-mail-a  | 2026-12-04 12:05:34,741 [INFO] [mailserver] DNS cache HIT: b.test MX
+minimail-mail-a  | 2026-12-04 12:05:34,742 [INFO] [mailserver] DNS cache HIT: mail.b.test A
+minimail-mail-a  | 2026-12-04 12:05:34,742 [INFO] [mailserver] [a.test] Relaying msg_id=6e726f8b-7edb-4e89-9901-7cab24b0f0d1 to 10.0.0.3:2525 (to=nobody@b.test)
+minimail-mail-a  | 2026-12-04 12:05:34,746 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for c.test MX
+minimail-mail-a  | 2026-12-04 12:05:34,748 [INFO] [mailserver] DNS resolved c.test MX -> [{'name': 'c.test', 'type': 15, 'ttl': 30, 'preference': 10, 'exchange': 'mail.c.test'}]
+minimail-mail-a  | 2026-12-04 12:05:34,748 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for mail.c.test A
+minimail-mail-a  | 2026-12-04 12:05:34,751 [INFO] [mailserver] DNS resolved mail.c.test A -> [{'name': 'mail.c.test', 'type': 1, 'ttl': 30, 'ip': '10.0.0.4'}]
+minimail-mail-a  | 2026-12-04 12:05:34,751 [INFO] [mailserver] [a.test] Relaying msg_id=e6b106f1-fef0-4686-9373-491e9c484541 to 10.0.0.4:2525 (to=carol@c.test)
+minimail-mail-a  | 2026-12-04 12:05:34,789 [INFO] [mailserver] [a.test] msg_id=e6b106f1-fef0-4686-9373-491e9c484541 delivered to 10.0.0.4
+minimail-mail-a  | 2026-12-04 12:05:35,101 [INFO] [mailserver] [a.test] Connected: 10.0.0.4:44608
+minimail-mail-a  | 2026-12-04 12:05:35,102 [INFO] [mailserver] [a.test] HELLO from c.test
+minimail-mail-a  | 2026-12-04 12:05:35,109 [INFO] [mailserver] [a.test] RELAY msg_id=b78fa9d5-3480-4a44-b6b5-af3c6363a0e1 (stored)
+minimail-mail-a  | 2026-12-04 12:05:35,110 [INFO] [mailserver] [a.test] Disconnected: 10.0.0.4:44608
+minimail-mail-a  | 2026-12-04 12:05:35,118 [INFO] [mailserver] DNS cache HIT: c.test MX
+minimail-mail-a  | 2026-12-04 12:05:35,119 [INFO] [mailserver] DNS cache HIT: mail.c.test A
+minimail-mail-a  | 2026-12-04 12:05:35,201 [INFO] [mailserver] [a.test] Relaying msg_id=427ebf37-43e6-459b-9613-f52f6a208897 to 10.0.0.4:2525 (to=carol@c.test)
+minimail-mail-a  | 2026-12-04 12:05:35,279 [INFO] [mailserver] [a.test] msg_id=427ebf37-43e6-459b-9613-f52f6a208897 delivered to 10.0.0.4
+minimail-mail-a  | 2026-12-04 12:05:35,349 [INFO] [mailserver] [a.test] Connected: 10.0.0.4:44616
+minimail-mail-a  | 2026-12-04 12:05:35,350 [INFO] [mailserver] [a.test] HELLO from c.test
+minimail-mail-a  | 2026-12-04 12:05:35,391 [INFO] [mailserver] [a.test] RELAY msg_id=82da2477-c0ff-4d16-9917-10d30352edfd (stored)
+minimail-mail-a  | 2026-12-04 12:05:35,393 [INFO] [mailserver] [a.test] Disconnected: 10.0.0.4:44616
+minimail-mail-a  | 2026-12-04 12:05:35,411 [INFO] [mailserver] [a.test] Disconnected: 10.0.0.1:47170
+minimail-mail-a  | 2026-12-04 12:07:53,765 [INFO] [mailserver] MailServer 'a.test' listening on 0.0.0.0:2525 (DNS=10.0.0.10:53)
+minimail-mail-a  | 2026-12-04 12:08:09,901 [INFO] [mailserver] [a.test] Connected: 10.0.0.1:56088
+minimail-mail-a  | 2026-12-04 12:08:09,931 [INFO] [mailserver] [a.test] LOGIN ok: alice
+minimail-mail-a  | 2026-12-04 12:08:09,936 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for b.test MX
+minimail-mail-a  | 2026-12-04 12:08:09,960 [INFO] [mailserver] DNS resolved b.test MX -> [{'name': 'b.test', 'type': 15, 'ttl': 30, 'preference': 10, 'exchange': 'mail.b.test'}]
+minimail-mail-a  | 2026-12-04 12:08:09,960 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for mail.b.test A
+minimail-mail-a  | 2026-12-04 12:08:09,964 [INFO] [mailserver] DNS resolved mail.b.test A -> [{'name': 'mail.b.test', 'type': 1, 'ttl': 30, 'ip': '10.0.0.3'}]
+minimail-mail-a  | 2026-12-04 12:08:10,000 [INFO] [mailserver] [a.test] Relaying msg_id=93fdcfff-0152-47e0-b8a2-f4031f0c2755 to 10.0.0.3:2525 (to=bob@b.test)
+minimail-mail-a  | 2026-12-04 12:08:10,100 [INFO] [mailserver] [a.test] msg_id=93fdcfff-0152-47e0-b8a2-f4031f0c2755 delivered to 10.0.0.3
+minimail-mail-a  | 2026-12-04 12:08:10,192 [INFO] [mailserver] [a.test] Disconnected: 10.0.0.1:56088
+minimail-mail-a  | 2026-12-04 12:09:01,801 [INFO] [mailserver] [a.test] Connected: 10.0.0.1:40872
+minimail-mail-a  | 2026-12-04 12:09:01,822 [INFO] [mailserver] [a.test] LOGIN ok: alice
+minimail-mail-a  | 2026-12-04 12:09:01,836 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for b.test MX
+minimail-mail-a  | 2026-12-04 12:09:01,848 [INFO] [mailserver] DNS resolved b.test MX -> [{'name': 'b.test', 'type': 15, 'ttl': 30, 'preference': 10, 'exchange': 'mail.b.test'}]
+minimail-mail-a  | 2026-12-04 12:09:01,848 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for mail.b.test A
+minimail-mail-a  | 2026-12-04 12:09:01,859 [INFO] [mailserver] DNS resolved mail.b.test A -> [{'name': 'mail.b.test', 'type': 1, 'ttl': 30, 'ip': '10.0.0.3'}]
+minimail-mail-a  | 2026-12-04 12:09:01,945 [INFO] [mailserver] [a.test] Relaying msg_id=159e5f1f-e2ef-4f2d-abb3-db03e8c75795 to 10.0.0.3:2525 (to=bob@b.test)
+minimail-mail-a  | 2026-12-04 12:09:02,767 [INFO] [mailserver] [a.test] msg_id=159e5f1f-e2ef-4f2d-abb3-db03e8c75795 delivered to 10.0.0.3
+minimail-mail-a  | 2026-12-04 12:09:03,042 [INFO] [mailserver] [a.test] Disconnected: 10.0.0.1:40872
+minimail-mail-a  | 2026-12-04 12:13:17,616 [INFO] [mailserver] [a.test] Connected: 10.0.0.1:48164
+minimail-mail-a  | 2026-12-04 12:13:17,656 [INFO] [mailserver] [a.test] LOGIN ok: alice
+minimail-mail-a  | 2026-12-04 12:13:17,662 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for b.test MX
+minimail-mail-a  | 2026-12-04 12:13:17,675 [INFO] [mailserver] DNS resolved b.test MX -> [{'name': 'b.test', 'type': 15, 'ttl': 30, 'preference': 10, 'exchange': 'mail.b.test'}]
+minimail-mail-a  | 2026-12-04 12:13:17,675 [INFO] [mailserver] DNS cache MISS: querying 10.0.0.10:53 for mail.b.test A
+minimail-mail-a  | 2026-12-04 12:13:17,677 [INFO] [mailserver] DNS resolved mail.b.test A -> [{'name': 'mail.b.test', 'type': 1, 'ttl': 30, 'ip': '10.0.0.3'}]
+minimail-mail-a  | 2026-12-04 12:13:17,696 [INFO] [mailserver] [a.test] Relaying msg_id=978a8a3b-70d3-4326-a4a4-38cc2c98ea7b to 10.0.0.3:2525 (to=bob@b.test)
+minimail-mail-a  | 2026-12-04 12:13:27,707 [ERROR] [mailserver] [a.test] msg_id=978a8a3b-70d3-4326-a4a4-38cc2c98ea7b relay to 10.0.0.3 timed out
+minimail-mail-a  | 2026-12-04 12:13:27,710 [INFO] [mailserver] [a.test] Disconnected: 10.0.0.1:48164

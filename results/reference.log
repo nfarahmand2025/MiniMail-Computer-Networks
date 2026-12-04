@@ -1,0 +1,34 @@
+﻿minimail-reference  | 2026-12-04 12:01:19,443 [c.test] INFO created account carol@c.test
+minimail-reference  | 2026-12-04 12:01:19,476 [c.test] INFO created account dave@c.test
+minimail-reference  | 2026-12-04 12:01:19,477 [c.test] INFO reference server for c.test listening on 0.0.0.0:2525 (TCP), name server 10.0.0.10:53
+minimail-reference  | 2026-12-04 12:05:34,586 [c.test] INFO 10.0.0.1:42354 connected
+minimail-reference  | 2026-12-04 12:05:34,663 [c.test] INFO 10.0.0.1:42354 [carol@c.test] LOGIN -> 200
+minimail-reference  | 2026-12-04 12:05:34,754 [c.test] INFO 10.0.0.2:48796 connected
+minimail-reference  | 2026-12-04 12:05:34,755 [c.test] INFO 10.0.0.2:48796 [server a.test] HELLO -> 200
+minimail-reference  | 2026-12-04 12:05:34,788 [c.test] INFO 10.0.0.2:48796 [server a.test] RELAY -> 250
+minimail-reference  | 2026-12-04 12:05:34,789 [c.test] INFO 10.0.0.2:48796 [server a.test] QUIT -> 200
+minimail-reference  | 2026-12-04 12:05:34,790 [c.test] INFO 10.0.0.2:48796 disconnected
+minimail-reference  | 2026-12-04 12:05:34,798 [c.test] INFO 10.0.0.1:42354 [carol@c.test] FETCH -> 200
+minimail-reference  | 2026-12-04 12:05:34,809 [c.test] INFO query a.test MX -> rcode 0, 1 answer(s) (attempt 1)
+minimail-reference  | 2026-12-04 12:05:34,812 [c.test] INFO query mail.a.test A -> rcode 0, 1 answer(s) (attempt 1)
+minimail-reference  | 2026-12-04 12:05:34,813 [c.test] INFO relaying b78fa9d5-3480-4a44-b6b5-af3c6363a0e1 to mail.a.test (10.0.0.2:2525)
+minimail-reference  | 2026-12-04 12:05:35,109 [c.test] INFO relay of b78fa9d5-3480-4a44-b6b5-af3c6363a0e1 accepted by mail.a.test
+minimail-reference  | 2026-12-04 12:05:35,110 [c.test] INFO 10.0.0.1:42354 [carol@c.test] SEND -> 200
+minimail-reference  | 2026-12-04 12:05:35,203 [c.test] INFO 10.0.0.2:48808 connected
+minimail-reference  | 2026-12-04 12:05:35,204 [c.test] INFO 10.0.0.2:48808 [server a.test] HELLO -> 200
+minimail-reference  | 2026-12-04 12:05:35,205 [c.test] INFO 10.0.0.2:48808 [server a.test] RELAY -> 202
+minimail-reference  | 2026-12-04 12:05:35,261 [c.test] INFO 10.0.0.2:48808 RELAY 427ebf37-43e6-459b-9613-f52f6a208897: received 1 attachment(s), 1048576 bytes, hashes OK
+minimail-reference  | 2026-12-04 12:05:35,278 [c.test] INFO 10.0.0.2:48808 [server a.test] RELAY -> 250
+minimail-reference  | 2026-12-04 12:05:35,280 [c.test] INFO 10.0.0.2:48808 [server a.test] QUIT -> 200
+minimail-reference  | 2026-12-04 12:05:35,280 [c.test] INFO 10.0.0.2:48808 disconnected
+minimail-reference  | 2026-12-04 12:05:35,292 [c.test] INFO 10.0.0.1:42354 [carol@c.test] FETCH -> 200
+minimail-reference  | 2026-12-04 12:05:35,316 [c.test] INFO 10.0.0.1:42354 [carol@c.test] FETCH sent 1 attachment(s) of 427ebf37-43e6-459b-9613-f52f6a208897
+minimail-reference  | 2026-12-04 12:05:35,323 [c.test] INFO 10.0.0.1:42354 [carol@c.test] SEND -> 202
+minimail-reference  | 2026-12-04 12:05:35,348 [c.test] INFO 10.0.0.1:42354 SEND 82da2477-c0ff-4d16-9917-10d30352edfd: received 1 attachment(s), 1048576 bytes, hashes OK
+minimail-reference  | 2026-12-04 12:05:35,348 [c.test] INFO cache hit a.test MX
+minimail-reference  | 2026-12-04 12:05:35,348 [c.test] INFO cache hit mail.a.test A
+minimail-reference  | 2026-12-04 12:05:35,348 [c.test] INFO relaying 82da2477-c0ff-4d16-9917-10d30352edfd to mail.a.test (10.0.0.2:2525)
+minimail-reference  | 2026-12-04 12:05:35,392 [c.test] INFO relay of 82da2477-c0ff-4d16-9917-10d30352edfd accepted by mail.a.test
+minimail-reference  | 2026-12-04 12:05:35,393 [c.test] INFO 10.0.0.1:42354 [carol@c.test] SEND -> 200
+minimail-reference  | 2026-12-04 12:05:35,416 [c.test] INFO 10.0.0.1:42354 [carol@c.test] QUIT -> 200
+minimail-reference  | 2026-12-04 12:05:35,417 [c.test] INFO 10.0.0.1:42354 disconnected
