@@ -1,0 +1,100 @@
+services:
+  nameserver:
+    build:
+      context: .
+      dockerfile: nameserver/Dockerfile
+    container_name: minimail-nameserver
+    environment:
+      DNS_HOST: "0.0.0.0"
+      DNS_PORT: "53"
+      ZONES_FILE: "/app/zones.txt"
+    volumes:
+      - ./zones.txt:/app/zones.txt:ro
+    ports:
+      - "5300:53/udp"
+    networks:
+      mail:
+        ipv4_address: 10.0.0.10
+    restart: unless-stopped
+
+  mail-a:
+    build:
+      context: .
+      dockerfile: mailserver/Dockerfile
+    container_name: minimail-mail-a
+    environment:
+      DOMAIN: "a.test"
+      HOST: "0.0.0.0"
+      PORT: "2525"
+      NAME_SERVER: "10.0.0.10"
+      NAME_SERVER_PORT: "53"
+      DATA_DIR: "/data"
+      ACCOUNTS: "alice:alice-pass"
+    volumes:
+      - mail_a_data:/data
+    ports:
+      - "2525:2525"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    depends_on:
+      - nameserver
+    networks:
+      mail:
+        ipv4_address: 10.0.0.2
+    restart: unless-stopped
+
+  mail-b:
+    build:
+      context: .
+      dockerfile: mailserver/Dockerfile
+    container_name: minimail-mail-b
+    environment:
+      DOMAIN: "b.test"
+      HOST: "0.0.0.0"
+      PORT: "2525"
+      NAME_SERVER: "10.0.0.10"
+      NAME_SERVER_PORT: "53"
+      DATA_DIR: "/data"
+      ACCOUNTS: "bob:bob-pass"
+    volumes:
+      - mail_b_data:/data
+    ports:
+      - "2526:2525"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    depends_on:
+      - nameserver
+    networks:
+      mail:
+        ipv4_address: 10.0.0.3
+    restart: unless-stopped
+
+  reference:
+    image: minimail-reference:1.0
+    container_name: minimail-reference
+    environment:
+      DOMAIN: "c.test"
+      NAME_SERVER: "10.0.0.10"
+      ACCOUNTS: "carol:carol-pass,dave:dave-pass"
+    ports:
+      - "2527:2525"
+    depends_on:
+      - nameserver
+    networks:
+      mail:
+        ipv4_address: 10.0.0.4
+    restart: unless-stopped
+
+volumes:
+  mail_a_data:
+  mail_b_data:
+
+networks:
+  mail:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.0.0.0/24
+          gateway: 10.0.0.1
